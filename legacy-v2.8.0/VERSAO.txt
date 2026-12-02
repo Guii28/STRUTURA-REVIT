@@ -1,0 +1,4 @@
+﻿STRUTURA Terreno v2.8.0
+Autodesk Revit 2027 / .NET 10
+Revisão de zoneamentos e memorial Excel — 01/10/2026
+Consultar AUDITORIA_ZONEAMENTOS_v2.8.0.md para fontes, cobertura e pendências.

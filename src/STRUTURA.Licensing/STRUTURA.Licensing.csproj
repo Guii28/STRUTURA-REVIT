@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>STRUTURA.Licensing</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\STRUTURA.Shared\STRUTURA.Shared.csproj" />
+    <ProjectReference Include="..\STRUTURA.MachineIdentity\STRUTURA.MachineIdentity.csproj" />
+  </ItemGroup>
+</Project>

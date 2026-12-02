@@ -1,0 +1,8 @@
+﻿STRUTURA 2.8.0 — 01/10/2026
+
+Revisão dos catálogos das sete cidades; regras sem confirmação não são aprovadas automaticamente.
+Novo memorial urbanístico Excel em cinco abas, fórmulas e detalhe por pavimento.
+Correção do CA, TO superior, recuos, entradas inconsistentes, migração de cadastros e paginação do PDF.
+Editor de parâmetros por uso com fonte legal.
+
+Ver AUDITORIA_ZONEAMENTOS_v2.8.0.md para mudanças, fontes, pendências legais e limites dos testes.

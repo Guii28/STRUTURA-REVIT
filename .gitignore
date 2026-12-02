@@ -1,0 +1,53 @@
+
+# Build outputs
+**/bin/
+**/obj/
+dist/
+client-package/
+
+# Installer payload
+src/STRUTURA.Installer/Payload/STRUTURA.PluginPayload.zip
+
+# Private keys and certificates
+secrets/AdminOnly/*.private.pem
+*.pfx
+*.p12
+
+# Debug symbols
+*.pdb
+
+# IDE
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.old
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+
+# Environment and API credentials
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+credentials.*
+config.local.json
+settings.local.json
+local.settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

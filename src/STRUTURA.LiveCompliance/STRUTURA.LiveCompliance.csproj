@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>STRUTURA.LiveCompliance</RootNamespace>
+    <AssemblyName>STRUTURA.LiveCompliance</AssemblyName>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <RevitInstallDir Condition="'$(RevitInstallDir)' == ''">C:\Program Files\Autodesk\Revit 2027</RevitInstallDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\Terrain16.png" LogicalName="STRUTURA.LiveCompliance.Resources.Terrain16.png" />
+    <EmbeddedResource Include="Resources\Terrain32.png" LogicalName="STRUTURA.LiveCompliance.Resources.Terrain32.png" />
+    <EmbeddedResource Include="Resources\CityHall16.png" LogicalName="STRUTURA.LiveCompliance.Resources.CityHall16.png" />
+    <EmbeddedResource Include="Resources\CityHall32.png" LogicalName="STRUTURA.LiveCompliance.Resources.CityHall32.png" />
+    <EmbeddedResource Include="Resources\License16.png" LogicalName="STRUTURA.LiveCompliance.Resources.License16.png" />
+    <EmbeddedResource Include="Resources\License32.png" LogicalName="STRUTURA.LiveCompliance.Resources.License32.png" />
+    <EmbeddedResource Include="Resources\Credits16.png" LogicalName="STRUTURA.LiveCompliance.Resources.Credits16.png" />
+    <EmbeddedResource Include="Resources\Credits32.png" LogicalName="STRUTURA.LiveCompliance.Resources.Credits32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>$(RevitInstallDir)\RevitAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>$(RevitInstallDir)\RevitAPIUI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

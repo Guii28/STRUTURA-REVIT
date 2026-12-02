@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>STRUTURA.LicenseGenerator</RootNamespace>
+    <AssemblyName>STRUTURA_LicenseManager</AssemblyName>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <ApplicationIcon>Assets\STRUTURA.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\STRUTURA.Shared\STRUTURA.Shared.csproj" />
+    <ProjectReference Include="..\STRUTURA.Licensing\STRUTURA.Licensing.csproj" />
+      <EmbeddedResource Include="Assets\STRUTURA_HORIZONTAL.png" LogicalName="STRUTURA.Brand.Horizontal.png" />
+    <EmbeddedResource Include="Assets\STRUTURA.ico" LogicalName="STRUTURA.Brand.Icon.ico" />
+  </ItemGroup>
+</Project>

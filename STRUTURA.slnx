@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/STRUTURA.Shared/STRUTURA.Shared.csproj" />
+    <Project Path="src/STRUTURA.MachineIdentity/STRUTURA.MachineIdentity.csproj" />
+    <Project Path="src/STRUTURA.Licensing/STRUTURA.Licensing.csproj" />
+    <Project Path="src/STRUTURA.Plugin/STRUTURA.Plugin.csproj" />
+    <Project Path="src/STRUTURA.LiveCompliance/STRUTURA.LiveCompliance.csproj" />
+    <Project Path="src/STRUTURA.Updater/STRUTURA.Updater.csproj" />
+    <Project Path="src/STRUTURA.Installer/STRUTURA.Installer.csproj" />
+    <Project Path="src/STRUTURA.LicenseGenerator/STRUTURA.LicenseGenerator.csproj" />
+  </Folder>
+</Solution>

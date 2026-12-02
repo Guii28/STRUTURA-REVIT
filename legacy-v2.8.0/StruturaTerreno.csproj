@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <Authors>Guilherme José Taborda</Authors>
+    <Company>Strutura Marketing &amp; Tecnologia</Company>
+    <Product>STRUTURA — Estudo do Terreno / Prefeitura</Product>
+    <Copyright>Copyright © 2026 Guilherme José Taborda. Todos os direitos reservados.</Copyright>
+    <Description>Plugin STRUTURA para estudo do terreno, parâmetros urbanísticos e relatórios no Revit.</Description>
+    <Version>2.8.0</Version>
+    <AssemblyVersion>2.8.0.0</AssemblyVersion>
+    <FileVersion>2.8.0.0</FileVersion>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <RevitInstallDir Condition="'$(RevitInstallDir)' == ''">C:\Program Files\Autodesk\Revit 2027</RevitInstallDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <EmbeddedResource Include="Resources\MemorialTemplate.xlsx" LogicalName="StruturaTerreno.MemorialTemplate.xlsx" />
+    <!-- DeveloperLicenseTools is a separate console application.
+         Explicitly exclude its sources from the Revit add-in compilation. -->
+    <Compile Remove="DeveloperLicenseTools\**\*.cs" />
+    <Compile Remove="DeveloperLicenseDashboard\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>$(RevitInstallDir)\RevitAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>$(RevitInstallDir)\RevitAPIUI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

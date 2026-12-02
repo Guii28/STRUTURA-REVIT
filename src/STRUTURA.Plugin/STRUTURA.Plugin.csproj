@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>StruturaTerreno</RootNamespace>
+    <AssemblyName>StruturaTerreno</AssemblyName>
+    <Optimize>true</Optimize>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <Product>STRUTURA - Estudo do Terreno / Prefeitura</Product>
+    <Description>Plugin STRUTURA para estudo do terreno, parâmetros urbanísticos e relatórios no Revit 2027.</Description>
+    <RevitInstallDir Condition="'$(RevitInstallDir)' == ''">C:\Program Files\Autodesk\Revit 2027</RevitInstallDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <EmbeddedResource Include="Resources\MemorialTemplate.xlsx" LogicalName="StruturaTerreno.MemorialTemplate.xlsx" />
+    <ProjectReference Include="..\STRUTURA.Shared\STRUTURA.Shared.csproj" />
+    <ProjectReference Include="..\STRUTURA.MachineIdentity\STRUTURA.MachineIdentity.csproj" />
+    <ProjectReference Include="..\STRUTURA.Licensing\STRUTURA.Licensing.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>$(RevitInstallDir)\RevitAPI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>$(RevitInstallDir)\RevitAPIUI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

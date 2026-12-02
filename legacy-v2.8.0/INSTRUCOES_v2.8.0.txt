@@ -1,0 +1,11 @@
+﻿STRUTURA 2.8.0 / Revit 2027
+
+1. Fechar o Revit e executar INSTALAR.bat na pasta de desenvolvimento.
+2. Abrir uma cópia de teste do projeto e gerar o Estudo do Terreno.
+3. Prefeitura / Zoneamento: escolher município, zona e perfil de uso quando aplicável.
+4. Informar área construída e área computável separadamente; permeável em branco é dado ausente, 0 é zero real.
+5. Para detalhamento, usar o botão de áreas e recuos por pavimento; 1=térreo, 2=superior, subsolos 0/-1 etc.
+6. Gerar o memorial Excel e o relatório PDF pelos respectivos botões.
+7. Conferir os itens REVISAR e as fontes antes de utilizar em processo municipal.
+
+Os arquivos antigos de distribuição não incorporam esta revisão. Consulte o relatório de auditoria para anexos pendentes e testes ainda necessários no Revit.
